@@ -1,36 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zahid Joy – Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zahid Joy – Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-    <header>
-        <h1>Zahid Joy</h1>
-        <p>Dreamer | Builder | Human</p>
+  <div class="container">
+    <header class="fade-in">
+      <img src="profile.jpg" alt="Zahid Joy" class="profile-pic"/>
+      <h1>Zahid Joy</h1>
+      <p class="tagline">Entrepreneur • Educator • Dreamer</p>
     </header>
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>Hello! I’m Zahid Joy. I love creating things on the internet. This is my personal space where I share a bit about myself and what I do.</p>
-        </section>
-        <section>
-            <h2>Projects</h2>
-            <ul>
-                <li><strong>Invesecurity</strong> – Business automation & investment guidance</li>
-                <li><strong>Educatum</strong> – Education platform for SSC/HSC students</li>
-                <li><strong>NoorHealth</strong> – Health & clinic initiative in KSA</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Contact</h2>
-            <p>Email: contact@zahidjoy.me</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2025 Zahid Joy. All rights reserved.</p>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="fade-in">
+      <h2>About Me</h2>
+      <p>Hello! I'm Zahid Joy – passionate about building ideas that make a difference. Whether it's a startup, an institute, or a new vision, I love giving it life.</p>
+    </section>
+
+    <section id="projects" class="fade-in">
+      <h2>My Projects</h2>
+      <ul>
+        <li><strong>Invesecurity</strong>: Business automation & investment setup</li>
+        <li><strong>Educatum</strong>: Smart learning for SSC/HSC students</li>
+        <li><strong>NoorHealth</strong>: Reliable medical services in Saudi Arabia</li>
+      </ul>
+    </section>
+
+    <section id="blog" class="fade-in">
+      <h2>Blog Highlights</h2>
+      <article>
+        <h3>🔍 How I Built My First Business</h3>
+        <p>Starting was the hardest part. But once I did, momentum took over. Here’s what I learned...</p>
+      </article>
+      <article>
+        <h3>🚀 Lessons from Teaching 1,000+ Students</h3>
+        <p>Educatum was more than a platform—it was a revolution in how we see learning...</p>
+      </article>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <h2>Contact Me</h2>
+      <form action="https://formspree.io/f/yourformid" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="_replyto" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="fade-in">
+      <p>&copy; 2025 Zahid Joy. Made with ❤️ and ambition.</p>
     </footer>
+  </div>
 </body>
 </html>

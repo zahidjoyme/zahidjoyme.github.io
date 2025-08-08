@@ -1,27 +1,114 @@
+html {
+  scroll-behavior: smooth;
+}
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #f4f4f4;
-    color: #333;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
 }
 header {
-    background: #2c3e50;
-    color: white;
-    padding: 40px 20px;
-    text-align: center;
+  text-align: center;
+  padding-bottom: 30px;
 }
-main {
-    padding: 20px;
-    max-width: 800px;
-    margin: auto;
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  object-fit: cover;
+  margin-bottom: 10px;
 }
-section {
-    margin-bottom: 30px;
+h1 {
+  font-size: 2.2em;
+  margin: 10px 0 5px;
+}
+.tagline {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+nav {
+  text-align: center;
+  margin-bottom: 40px;
+}
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #0ea5e9;
+}
+h2 {
+  color: #38bdf8;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+ul {
+  padding-left: 20px;
+}
+article {
+  background: #1e293b;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 6px;
+}
+article h3 {
+  margin: 0 0 10px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+input, textarea {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+textarea {
+  height: 120px;
+}
+button {
+  margin-top: 15px;
+  padding: 12px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #0ea5e9;
 }
 footer {
-    text-align: center;
-    padding: 20px;
-    background: #2c3e50;
-    color: white;
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  border-top: 1px solid #334155;
+  color: #64748b;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
